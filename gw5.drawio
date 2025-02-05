@@ -1,0 +1,152 @@
+<mxfile host="app.diagrams.net" modified="2024-08-18T06:39:55.674Z" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.0.0 Safari/537.36" etag="VflXgMjYZoyyVwbvR6CT" version="24.6.4" type="google">
+  <diagram name="Page-1" id="0csy3mGauYErvoSq6yCy">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="pM6xmWGaWq1-af7Ob2TO-1" value="RealEstateApp" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="110" width="230" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="pM6xmWGaWq1-af7Ob2TO-3" value="-_service" style="text;strokeColor=none;align=center;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="pM6xmWGaWq1-af7Ob2TO-1">
+          <mxGeometry x="60" y="20" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="pM6xmWGaWq1-af7Ob2TO-4" value="+run()&lt;div&gt;+_add_property()&lt;/div&gt;&lt;div&gt;+_add_owner()&lt;/div&gt;&lt;div&gt;+_add_buyer()&lt;/div&gt;&lt;div&gt;+_associate_buyer_with_property()&lt;/div&gt;&lt;div&gt;+_view_all_properties()&lt;/div&gt;&lt;div&gt;+_delete_property()&lt;/div&gt;&lt;div&gt;+_view_all_owners()&lt;/div&gt;&lt;div&gt;+_view_all_buyers()&lt;/div&gt;&lt;div&gt;+_search_buyer()&lt;/div&gt;&lt;div&gt;+_search_owner()&lt;/div&gt;&lt;div&gt;+_search_property()&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="pM6xmWGaWq1-af7Ob2TO-1">
+          <mxGeometry x="10" y="80" width="210" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="pM6xmWGaWq1-af7Ob2TO-2" value="" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="pM6xmWGaWq1-af7Ob2TO-1" target="pM6xmWGaWq1-af7Ob2TO-1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="150" y="320" as="sourcePoint" />
+            <mxPoint x="200" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pM6xmWGaWq1-af7Ob2TO-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="pM6xmWGaWq1-af7Ob2TO-7" target="pM6xmWGaWq1-af7Ob2TO-12">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="390" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pM6xmWGaWq1-af7Ob2TO-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" edge="1" parent="1" source="pM6xmWGaWq1-af7Ob2TO-7" target="pM6xmWGaWq1-af7Ob2TO-21">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="320" as="targetPoint" />
+            <mxPoint x="290" y="592.5" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="360" y="593" />
+              <mxPoint x="360" y="300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pM6xmWGaWq1-af7Ob2TO-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="pM6xmWGaWq1-af7Ob2TO-7" target="pM6xmWGaWq1-af7Ob2TO-29">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="240" y="900" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pM6xmWGaWq1-af7Ob2TO-7" value="RealEstateServuce" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="520" width="200" height="290" as="geometry" />
+        </mxCell>
+        <mxCell id="pM6xmWGaWq1-af7Ob2TO-8" value="-_property_repo&lt;div&gt;-_owner_repo&lt;/div&gt;&lt;div&gt;-_buyer_repo&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="pM6xmWGaWq1-af7Ob2TO-7">
+          <mxGeometry x="40" y="20" width="110" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="pM6xmWGaWq1-af7Ob2TO-10" value="+list_all_properties()&lt;div&gt;+list_all_owners()&lt;/div&gt;&lt;div&gt;+list_all_buyer()&lt;/div&gt;&lt;div&gt;+delete_property_by_id()&lt;/div&gt;&lt;div&gt;+find_owner_by_name()&lt;/div&gt;&lt;div&gt;+add_owner()&lt;/div&gt;&lt;div&gt;+add_property()&lt;/div&gt;&lt;div&gt;+search_buyer_by_name()&lt;/div&gt;&lt;div&gt;+search_owner_by_name()&lt;/div&gt;&lt;div&gt;+search_property_by_id()&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="pM6xmWGaWq1-af7Ob2TO-7">
+          <mxGeometry x="15" y="100" width="170" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="pM6xmWGaWq1-af7Ob2TO-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="pM6xmWGaWq1-af7Ob2TO-4" target="pM6xmWGaWq1-af7Ob2TO-7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="175" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pM6xmWGaWq1-af7Ob2TO-9" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="70" y="600" as="sourcePoint" />
+            <mxPoint x="270" y="600" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="170" y="600" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pM6xmWGaWq1-af7Ob2TO-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="pM6xmWGaWq1-af7Ob2TO-12" target="pM6xmWGaWq1-af7Ob2TO-17">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="500" y="760" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pM6xmWGaWq1-af7Ob2TO-12" value="PropertyRepo" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="500" width="200" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="pM6xmWGaWq1-af7Ob2TO-13" value="-_storage&lt;div&gt;-_properties&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="pM6xmWGaWq1-af7Ob2TO-12">
+          <mxGeometry x="40" y="20" width="90" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="pM6xmWGaWq1-af7Ob2TO-15" value="+add_property()&lt;div&gt;+list_properties()&lt;/div&gt;&lt;div&gt;+get_property_by_id()&lt;/div&gt;&lt;div&gt;+delete_property()&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="pM6xmWGaWq1-af7Ob2TO-12">
+          <mxGeometry x="30" y="80" width="140" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="pM6xmWGaWq1-af7Ob2TO-14" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="560" as="sourcePoint" />
+            <mxPoint x="600" y="560" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="500" y="560" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pM6xmWGaWq1-af7Ob2TO-17" value="Property" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="740" width="180" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="pM6xmWGaWq1-af7Ob2TO-18" value="-property_id&lt;div&gt;-owner_name&lt;/div&gt;&lt;div&gt;-address&lt;/div&gt;&lt;div&gt;-price&lt;/div&gt;&lt;div&gt;-square_footage&lt;/div&gt;&lt;div&gt;-bedrooms&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="pM6xmWGaWq1-af7Ob2TO-17">
+          <mxGeometry x="35" y="30" width="110" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="pM6xmWGaWq1-af7Ob2TO-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="pM6xmWGaWq1-af7Ob2TO-21" target="pM6xmWGaWq1-af7Ob2TO-26">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="680" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pM6xmWGaWq1-af7Ob2TO-21" value="Owner Repo" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="420" y="220" width="200" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="pM6xmWGaWq1-af7Ob2TO-22" value="-_storage&lt;div&gt;-_owners&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="pM6xmWGaWq1-af7Ob2TO-21">
+          <mxGeometry x="55" y="20" width="70" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="pM6xmWGaWq1-af7Ob2TO-24" value="+add_owner()&lt;div&gt;+list_owners()&lt;/div&gt;&lt;div&gt;+get_owner_by_id()&lt;/div&gt;&lt;div&gt;+delete_owner()&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="pM6xmWGaWq1-af7Ob2TO-21">
+          <mxGeometry x="30" y="70" width="130" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="pM6xmWGaWq1-af7Ob2TO-23" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="420" y="280" as="sourcePoint" />
+            <mxPoint x="620" y="280" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="530" y="280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pM6xmWGaWq1-af7Ob2TO-26" value="Owner" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="650" y="400" width="140" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="pM6xmWGaWq1-af7Ob2TO-27" value="-owner_id&lt;div&gt;-firstname&lt;/div&gt;&lt;div&gt;-lastname&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="pM6xmWGaWq1-af7Ob2TO-26">
+          <mxGeometry x="45" y="40" width="80" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="pM6xmWGaWq1-af7Ob2TO-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="pM6xmWGaWq1-af7Ob2TO-29" target="pM6xmWGaWq1-af7Ob2TO-36">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="980" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pM6xmWGaWq1-af7Ob2TO-29" value="BuyerRepo" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="140" y="890" width="160" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="pM6xmWGaWq1-af7Ob2TO-30" value="-_storage&lt;div&gt;-_buyers&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="pM6xmWGaWq1-af7Ob2TO-29">
+          <mxGeometry x="60" y="20" width="70" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="pM6xmWGaWq1-af7Ob2TO-34" value="+add-bueyer()&lt;div&gt;+list_buyers()&lt;/div&gt;&lt;div&gt;+get_buyer_by_id()&lt;/div&gt;&lt;div&gt;+delete_buyer()&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="pM6xmWGaWq1-af7Ob2TO-29">
+          <mxGeometry x="15" y="88" width="130" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="pM6xmWGaWq1-af7Ob2TO-31" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="140" y="960" as="sourcePoint" />
+            <mxPoint x="300" y="960" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pM6xmWGaWq1-af7Ob2TO-36" value="Buyer" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="390" y="920" width="170" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="pM6xmWGaWq1-af7Ob2TO-37" value="-buyer_id&lt;div&gt;-name&lt;/div&gt;&lt;div&gt;-phone&lt;/div&gt;&lt;div&gt;-email&lt;/div&gt;&lt;div&gt;-interested_properties&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="pM6xmWGaWq1-af7Ob2TO-36">
+          <mxGeometry x="20" y="30" width="140" height="90" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
