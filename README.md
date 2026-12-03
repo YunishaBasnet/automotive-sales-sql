@@ -107,13 +107,16 @@ SQL analytical techniques rather than represent
 actual dealership performance.
 
 
+
 ## Project Files
 
-- `fpm.sql` — Database schema, sample records,
-  SQL views and audit trigger.
-- `.drawio` files — Database modeling diagrams.
-- Module documents — Academic design and
-  implementation documentation.
+| File or Folder | Description |
+| --- | --- |
+| [Database Setup](sql/fpm.sql) | Database schema, sample data, views and triggers |
+| [Business Analysis](sql/business_analysis.sql) | Business analytics and sales KPIs |
+| [Diagrams](diagrams/) | Database design diagrams |
+| [Documentation](documentation/) | Academic project documentation |
+
 
 ## Tools and Technologies
 
