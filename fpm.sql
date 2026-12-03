@@ -180,7 +180,7 @@ FOR EACH ROW
 BEGIN
     IF NEW.ListPrice <> OLD.ListPrice THEN
         INSERT INTO PriceStickerAudit (VehicleID, OldListPrice, NewListPrice, UpdatedBy)
-        VALUES (NEW.VehicleID, OLD.ListPrice, NEW.ListPrice, 'User123'); 
+        VALUES (NEW.VehicleID, OLD.ListPrice, NEW.ListPrice, USER()); 
     END IF;
 END;
 //
