@@ -70,6 +70,43 @@ Implements a database trigger designed to record changes
 to vehicle list prices, including previous prices,
 updated prices and timestamps.
 
+## Business Analytics
+
+The `business_analysis.sql` file contains 10 SQL
+queries addressing automotive dealership business
+questions.
+
+### Analytical Techniques
+
+- Aggregate functions: SUM, AVG, COUNT
+- GROUP BY and ORDER BY
+- Multi-table joins
+- CASE WHEN statements
+- Subqueries
+- Common Table Expressions (CTEs)
+- Window functions and ranking
+- Revenue contribution analysis
+- Sales and commission analysis
+
+### Sample Dataset Insights
+
+| KPI | Value |
+| --- | ---: |
+| Total Sales Revenue | $118,000 |
+| Average Sale Price | $23,600 |
+| Vehicles Sold | 5 |
+| Unique Customers | 5 |
+| SUV Revenue | $51,000 |
+
+SUVs account for approximately 43.22% of the
+recorded transaction revenue.
+
+These findings are based on a small academic
+sample dataset and are intended to demonstrate
+SQL analytical techniques rather than represent
+actual dealership performance.
+
+
 ## Project Files
 
 - `fpm.sql` — Database schema, sample records,
