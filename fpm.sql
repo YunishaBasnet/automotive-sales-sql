@@ -56,13 +56,26 @@ CREATE TABLE BillOfSale (
     FOREIGN KEY (VehicleID) REFERENCES PriceSticker(VehicleID)
 );
 
+CREATE TABLE Salesperson (
+    SalespersonID INT PRIMARY KEY,
+    SalespersonName VARCHAR(100) NOT NULL
+);
+
+INSERT INTO Salesperson VALUES
+(11, 'Salesperson X'),
+(12, 'Salesperson Y'),
+(13, 'Salesperson Z'),
+(14, 'Salesperson A'),
+(15, 'Salesperson B');
+
 CREATE TABLE SalespersonPerformanceReport (
     ReportID INT PRIMARY KEY,
     SalespersonID INT,
     MonthYear DATE,
     TotalSalesValue DECIMAL(12, 2),
     TotalCommissionEarned DECIMAL(10, 2),
-    FOREIGN KEY (SalespersonID) REFERENCES PriceSticker(VehicleID)
+    FOREIGN KEY (SalespersonID)
+        REFERENCES Salesperson(SalespersonID)
 );
 
 CREATE TABLE CustomerSatisfactionSurvey (
